@@ -145,15 +145,11 @@
       <p>Please be aware that resetting or uninstalling the app may permanently erase your progress. Nexora Studios cannot recover locally stored progress from a server.</p>
 
       <h2>6. Advertising and Third-Party Services</h2>
-      <p>The current release configuration has production advertising disabled.</p>
-      <p>Although the Google Mobile Ads SDK is included in the app package in preparation for a future advertising-supported release, the current release does not initialize the advertising SDK or request production advertisements.</p>
-      <p>Developer testing builds may use Google's official sample test advertisements. These are for development and testing purposes only.</p>
-      <p><strong>Future advertising changes:</strong> If production advertising is introduced, WorldWise may use Google AdMob, a service provided by Google LLC. When enabled, advertising services may process information such as advertising or app-related identifiers, IP address, approximate location derived from IP address, ad interactions, and advertising diagnostics.</p>
-      <p>Before production advertising is enabled, we intend to integrate Google's User Messaging Platform (UMP), provide appropriate privacy choices, and update this Privacy Policy to explain the actual data processing and applicable consent arrangements.</p>
-      <p>No future advertising data practices described above should be understood as active in the current release.</p>
+      <p>The Google User Messaging Platform (UMP) SDK and consent-management code are integrated into the app. In the current release configuration, production advertising remains disabled and the consent-message rollout is not active while the applicable production configuration and privacy messages are being finalized and verified.</p>
+      <p>Before production advertising is enabled, we will verify and publish the applicable consent messages, confirm the actual data processing and privacy choices, and update this Privacy Policy as needed.</p>
 
       <h2>7. Analytics and Crash Reporting</h2>
-      <p>The current app implementation does not include Firebase Analytics, Firebase Crashlytics, or a separate third-party analytics or crash-reporting SDK.</p>
+      <p>The current app implementation does not integrate Firebase Analytics or Firebase Crashlytics, and does not operate a separate analytics or crash-reporting service. Google Mobile Ads and its related dependencies are described separately in Section 6.</p>
       <p>The app may write technical diagnostic messages to the Android device's local system log for troubleshooting. The current implementation does not upload these logs to a Nexora Studios server.</p>
       <p>Android or Google Play may independently process crash or stability diagnostics according to the user's device and Google Play settings. Such platform-level processing is separate from information collected by Nexora Studios through the app.</p>
 
